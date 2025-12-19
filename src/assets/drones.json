@@ -1,0 +1,752 @@
+[
+    {
+        "id": "v168-alpha",
+        "name": "V168 Drone",
+        "series": "Series Alpha",
+        "category": "Entry Level",
+        "price": 18500,
+        "currency": "BDT",
+        "image": "https://static.wixstatic.com/media/adf412_0bc48a257fd541aca0377f65206d6bde~mv2.png",
+        "description": "The perfect entry-point for aspiring pilots. Engineered for stability and ease of use without compromising on optics.",
+        "features": [
+            "Full HD Resolution Optics",
+            "2.5 KM Flight Range",
+            "500M Altitude | GPS Enabled",
+            "Auto-Return Home Function"
+        ],
+        "specs": {
+            "battery": "30 MINS",
+            "weight": "249g",
+            "maxSpeed": "16 m/s",
+            "gimbal": "2-Axis Electronic",
+            "sensor": "1/2.3\" CMOS"
+        },
+        "isFeatured": false,
+        "stock": 12
+    },
+    {
+        "id": "sx1-cinematic",
+        "name": "SX-1 Cinematic",
+        "series": "Pro Series",
+        "category": "Professional",
+        "price": 23500,
+        "currency": "BDT",
+        "image": "https://rokbucket.rokomari.io/ProductNew20190903/1104X1581/New_Drone_S151-Non_Brand-4df9c-431362.png",
+        "description": "A cinematic powerhouse designed for content creators. Capture breathtaking 4K footage with mechanical stabilization.",
+        "features": [
+            "4K Cinematic Grade Camera",
+            "3.5 KM Extended Range",
+            "3-Axis Mechanical Gimbal",
+            "Intelligent Follow-Me Mode"
+        ],
+        "specs": {
+            "battery": "35 MINS",
+            "weight": "540g",
+            "maxSpeed": "19 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "1\" CMOS"
+        },
+        "isFeatured": true,
+        "stock": 5
+    },
+    {
+        "id": "phantom-x",
+        "name": "Phantom X",
+        "series": "Stealth Series",
+        "category": "Enterprise",
+        "price": 45000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/phantom-x.png",
+        "description": "Industrial grade surveillance and mapping. Built to withstand extreme weather conditions.",
+        "features": [
+            "Thermal Imaging Support",
+            "8 KM Ultra-Range Sync",
+            "IP54 Water Resistance",
+            "Collision Avoidance 360"
+        ],
+        "specs": {
+            "battery": "45 MINS",
+            "weight": "900g",
+            "maxSpeed": "23 m/s",
+            "gimbal": "Modular",
+            "sensor": "Triple Optical Zoom"
+        },
+        "isFeatured": false,
+        "stock": 3
+    },
+    {
+        "id": "wasp-fpv",
+        "name": "Wasp FPV",
+        "series": "Racing",
+        "category": "Sport",
+        "price": 21000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/wasp-fpv.png",
+        "description": "Pure speed. Experience the thrill of first-person view racing with zero-latency transmission.",
+        "features": [
+            "140 KM/H Top Speed",
+            "Low Latency Digital Link",
+            "Carbon Fiber Frame",
+            "Custom BetaFlight OS"
+        ],
+        "specs": {
+            "battery": "12 MINS",
+            "weight": "450g",
+            "maxSpeed": "38 m/s",
+            "gimbal": "Fixed Wide Angle",
+            "sensor": "Sony STARVIS"
+        },
+        "isFeatured": true,
+        "stock": 8
+    },
+    {
+        "id": "mini-m2",
+        "name": "Mini M2",
+        "series": "Series Alpha",
+        "category": "Compact",
+        "price": 15500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/mini-m2.png",
+        "description": "Ultralight and foldable. The best companion for travelers and hikers.",
+        "features": [
+            "Palm-sized Foldable Design",
+            "2.7K Video Recording",
+            "Level 5 Wind Resistance",
+            "QuickShot Templates"
+        ],
+        "specs": {
+            "battery": "25 MINS",
+            "weight": "199g",
+            "maxSpeed": "13 m/s",
+            "gimbal": "2-Axis Mechanical",
+            "sensor": "1/2.3\" CMOS"
+        },
+        "isFeatured": false,
+        "stock": 20
+    },
+    {
+        "id": "atlas-heavy",
+        "name": "Atlas Heavy",
+        "series": "Enterprise",
+        "category": "Agricultural",
+        "price": 85000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/atlas-heavy.png",
+        "description": "Designed for precision agriculture and heavy-lift operations. Includes 10L spray tank.",
+        "features": [
+            "15KG Payload Capacity",
+            "Dual Battery System",
+            "RTK Precision Mapping",
+            "Automated Flight Paths"
+        ],
+        "specs": {
+            "battery": "20 MINS (Loaded)",
+            "weight": "4.2kg",
+            "maxSpeed": "10 m/s",
+            "gimbal": "N/A",
+            "sensor": "Multispectral"
+        },
+        "isFeatured": false,
+        "stock": 2
+    },
+    {
+        "id": "vortex-8",
+        "name": "Vortex 8",
+        "series": "Pro Series",
+        "category": "Professional",
+        "price": 32000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/vortex-8.png",
+        "description": "The ultimate night-vision drone. Captures crystal clear details in low-light environments.",
+        "features": [
+            "NightVision Pro Sensor",
+            "5 KM Range",
+            "Silent Rotor Technology",
+            "32GB Internal Storage"
+        ],
+        "specs": {
+            "battery": "32 MINS",
+            "weight": "680g",
+            "maxSpeed": "18 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "Super 35mm Equivalent"
+        },
+        "isFeatured": true,
+        "stock": 7
+    },
+    {
+        "id": "sky-scout",
+        "name": "Sky Scout",
+        "series": "Series Alpha",
+        "category": "Entry Level",
+        "price": 12000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/sky-scout.png",
+        "description": "Education-focused drone. Durable and safe for indoor flight.",
+        "features": [
+            "360 Propeller Guards",
+            "Gesture Control",
+            "Stunt Flip Modes",
+            "720p HD Camera"
+        ],
+        "specs": {
+            "battery": "15 MINS",
+            "weight": "85g",
+            "maxSpeed": "8 m/s",
+            "gimbal": "Fixed",
+            "sensor": "Basic CMOS"
+        },
+        "isFeatured": false,
+        "stock": 50
+    },
+    {
+        "id": "titan-fpv",
+        "name": "Titan FPV",
+        "series": "Racing",
+        "category": "Sport",
+        "price": 28500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/titan-fpv.png",
+        "description": "Long-range FPV. Explore mountains and valleys with an immersive cockpit experience.",
+        "features": [
+            "Digital FPV Goggles Included",
+            "7KM Signal Penetration",
+            "GPS Rescue Mode",
+            "High-Torque Motors"
+        ],
+        "specs": {
+            "battery": "18 MINS",
+            "weight": "720g",
+            "maxSpeed": "32 m/s",
+            "gimbal": "Single-Axis Pitch",
+            "sensor": "DJI Air Unit Compatible"
+        },
+        "isFeatured": false,
+        "stock": 4
+    },
+    {
+        "id": "oracle-v3",
+        "name": "Oracle V3",
+        "series": "Stealth Series",
+        "category": "Professional",
+        "price": 39900,
+        "currency": "BDT",
+        "image": "https://example.com/drones/oracle-v3.png",
+        "description": "AI-powered drone that learns your environment. Perfect for complex indoor scanning.",
+        "features": [
+            "Neural Sync Technology",
+            "Lidar Mapping Ready",
+            "Encryption Security Level 4",
+            "Obstacle Bypass AI"
+        ],
+        "specs": {
+            "battery": "40 MINS",
+            "weight": "810g",
+            "maxSpeed": "20 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "48MP Quad Bayer"
+        },
+        "isFeatured": true,
+        "stock": 6
+    },
+    {
+        "id": "helios-prime",
+        "name": "Helios Prime",
+        "series": "Pro Series",
+        "category": "Professional",
+        "price": 31500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/helios-prime.png",
+        "description": "Solar-assisted flight for extended endurance. Optimized for long-range landscape photography.",
+        "features": [
+            "Solar-Hybrid Power Cell",
+            "6 KM Video Transmission",
+            "Variable Aperture Lens",
+            "OcuSync 3.0 Integration"
+        ],
+        "specs": {
+            "battery": "55 MINS",
+            "weight": "820g",
+            "maxSpeed": "21 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "1.2\" CMOS"
+        },
+        "isFeatured": false,
+        "stock": 4
+    },
+    {
+        "id": "shadow-nano",
+        "name": "Shadow Nano",
+        "series": "Stealth Series",
+        "category": "Compact",
+        "price": 14200,
+        "currency": "BDT",
+        "image": "https://example.com/drones/shadow-nano.png",
+        "description": "The world's quietest micro-drone. Stealth rotors and a matte black finish for discreet operations.",
+        "features": [
+            "Whisper-Drive Technology",
+            "4K HDR Photo Support",
+            "Under-250g Regulatory Exemption",
+            "Integrated Propeller Guards"
+        ],
+        "specs": {
+            "battery": "28 MINS",
+            "weight": "245g",
+            "maxSpeed": "14 m/s",
+            "gimbal": "3-Axis Digital",
+            "sensor": "1/2\" CMOS"
+        },
+        "isFeatured": false,
+        "stock": 15
+    },
+    {
+        "id": "apex-interceptor",
+        "name": "Apex Interceptor",
+        "series": "Racing",
+        "category": "Sport",
+        "price": 35000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/apex-interceptor.png",
+        "description": "Engineered for elite competitive racing. A titanium-reinforced frame with extreme acceleration.",
+        "features": [
+            "0-100 KM/H in 1.8s",
+            "ELRS Radio Link",
+            "Titanium Alloy Frame",
+            "6S High-Voltage System"
+        ],
+        "specs": {
+            "battery": "8 MINS",
+            "weight": "390g",
+            "maxSpeed": "45 m/s",
+            "gimbal": "Fixed Racing Cam",
+            "sensor": "0.001 Lux Starlight"
+        },
+        "isFeatured": true,
+        "stock": 3
+    },
+    {
+        "id": "terra-mapper-v2",
+        "name": "Terra Mapper V2",
+        "series": "Enterprise",
+        "category": "Industrial",
+        "price": 72000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/terra-mapper.png",
+        "description": "High-precision surveying drone with built-in LiDAR for 3D terrain modeling.",
+        "features": [
+            "Live 3D Cloud Mapping",
+            "Centimeter-Level RTK",
+            "Dual Payload Support",
+            "Mission Planning Software"
+        ],
+        "specs": {
+            "battery": "42 MINS",
+            "weight": "2.1kg",
+            "maxSpeed": "15 m/s",
+            "gimbal": "Removable 3-Axis",
+            "sensor": "45MP Full Frame"
+        },
+        "isFeatured": false,
+        "stock": 2
+    },
+    {
+        "id": "aqua-wing-x",
+        "name": "Aqua Wing X",
+        "series": "Series Alpha",
+        "category": "Specialized",
+        "price": 27800,
+        "currency": "BDT",
+        "image": "https://example.com/drones/aqua-wing.png",
+        "description": "Amphibious flight capabilities. Can land on water and capture 4K footage above and below the surface.",
+        "features": [
+            "IP68 Fully Waterproof",
+            "Floating Landing Gear",
+            "Corrosion Resistant Motors",
+            "Underwater LED Spotlight"
+        ],
+        "specs": {
+            "battery": "22 MINS",
+            "weight": "950g",
+            "maxSpeed": "12 m/s",
+            "gimbal": "Internal Waterproof",
+            "sensor": "1/1.8\" CMOS"
+        },
+        "isFeatured": true,
+        "stock": 6
+    },
+    {
+        "id": "nova-spark",
+        "name": "Nova Spark",
+        "series": "Series Alpha",
+        "category": "Entry Level",
+        "price": 9500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/nova-spark.png",
+        "description": "The ultimate selfie drone. Voice-activated and follows your hand gestures.",
+        "features": [
+            "Face Recognition Lock",
+            "Instant Social Sharing",
+            "Voice Commands",
+            "Optical Flow Positioning"
+        ],
+        "specs": {
+            "battery": "18 MINS",
+            "weight": "150g",
+            "maxSpeed": "9 m/s",
+            "gimbal": "1-Axis Tilt",
+            "sensor": "12MP Photo"
+        },
+        "isFeatured": false,
+        "stock": 40
+    },
+    {
+        "id": "manta-ray-fpv",
+        "name": "Manta Ray FPV",
+        "series": "Racing",
+        "category": "Sport",
+        "price": 19500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/manta-ray.png",
+        "description": "A fixed-wing FPV drone for long-range soaring and cinematic mountain diving.",
+        "features": [
+            "Aerodynamic Fixed-Wing",
+            "15 KM Cruise Range",
+            "Auto-Launch Mode",
+            "Long-Range 900MHz Link"
+        ],
+        "specs": {
+            "battery": "60 MINS",
+            "weight": "1.1kg",
+            "maxSpeed": "28 m/s",
+            "gimbal": "Fixed Nose Cam",
+            "sensor": "4K Digital FPV"
+        },
+        "isFeatured": false,
+        "stock": 5
+    },
+    {
+        "id": "guardian-eye-s1",
+        "name": "Guardian Eye S1",
+        "series": "Stealth Series",
+        "category": "Industrial",
+        "price": 54000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/guardian-eye.png",
+        "description": "24/7 autonomous security drone with thermal patrol scheduling.",
+        "features": [
+            "Thermal Heat Maps",
+            "AI Human/Vehicle Detection",
+            "Automatic Docking/Charging",
+            "Encrypted Data Stream"
+        ],
+        "specs": {
+            "battery": "35 MINS",
+            "weight": "1.4kg",
+            "maxSpeed": "17 m/s",
+            "gimbal": "Dual Thermal/Optical",
+            "sensor": "FLIR Boson"
+        },
+        "isFeatured": true,
+        "stock": 2
+    },
+    {
+        "id": "pulse-vibe-z",
+        "name": "Pulse Vibe Z",
+        "series": "Pro Series",
+        "category": "Professional",
+        "price": 26500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/pulse-vibe.png",
+        "description": "Designed for live streamers. Broadcasts 4K directly to the cloud with ultra-low latency.",
+        "features": [
+            "Direct-to-YouTube/Twitch",
+            "Internal 5G SIM Slot",
+            "Active Track 5.0",
+            "Lossless Zoom Optics"
+        ],
+        "specs": {
+            "battery": "30 MINS",
+            "weight": "600g",
+            "maxSpeed": "16 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "Micro 4/3 Sensor"
+        },
+        "isFeatured": false,
+        "stock": 9
+    },
+    {
+        "id": "zenith-max",
+        "name": "Zenith Max",
+        "series": "Enterprise",
+        "category": "Agricultural",
+        "price": 110000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/zenith-max.png",
+        "description": "Top-tier agricultural drone with 30L tank and radar-based terrain following.",
+        "features": [
+            "30L Liquid Capacity",
+            "Micron-Level Spraying",
+            "Spherical Obstacle Avoidance",
+            "Smart Battery Fast-Charge"
+        ],
+        "specs": {
+            "battery": "15 MINS (Full Tank)",
+            "weight": "12.5kg",
+            "maxSpeed": "7 m/s",
+            "gimbal": "FPV View Only",
+            "sensor": "Multispectral AI"
+        },
+        "isFeatured": false,
+        "stock": 1
+    },
+    {
+        "id": "stinger-mini",
+        "name": "Stinger Mini",
+        "series": "Nano Series",
+        "category": "Compact",
+        "price": 6500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/stinger-mini.png",
+        "description": "The ultimate indoor flyer. Small enough to fit in your pocket, durable enough to survive any crash.",
+        "features": [
+            "Propeller Full-Guard Cage",
+            "Altitude Hold Mode",
+            "360 Degree Flip Button",
+            "USB-C Fast Charging"
+        ],
+        "specs": {
+            "battery": "12 MINS",
+            "weight": "65g",
+            "maxSpeed": "6 m/s",
+            "gimbal": "None",
+            "sensor": "720p Static"
+        },
+        "isFeatured": false,
+        "stock": 100
+    },
+    {
+        "id": "orbit-360",
+        "name": "Orbit 360",
+        "series": "Series Alpha",
+        "category": "Specialized",
+        "price": 29900,
+        "currency": "BDT",
+        "image": "https://example.com/drones/orbit-360.png",
+        "description": "Equipped with dual-lens technology to capture 360-degree VR-ready aerial footage.",
+        "features": [
+            "Dual 4K Fisheye Lenses",
+            "Invisible Selfie Stick Effect",
+            "VR Headset Compatible Stream",
+            "6-Axis Gyro Stabilization"
+        ],
+        "specs": {
+            "battery": "25 MINS",
+            "weight": "720g",
+            "maxSpeed": "15 m/s",
+            "gimbal": "Electronic Horizon Lock",
+            "sensor": "Dual 1/2.3\" CMOS"
+        },
+        "isFeatured": true,
+        "stock": 8
+    },
+    {
+        "id": "skylark-eco",
+        "name": "Skylark Eco",
+        "series": "Series Alpha",
+        "category": "Entry Level",
+        "price": 11500,
+        "currency": "BDT",
+        "image": "https://example.com/drones/skylark-eco.png",
+        "description": "Built from recycled polymer. A sustainable choice for hobbyists who care about the environment.",
+        "features": [
+            "Eco-Friendly Chassis",
+            "Low Energy Consumption",
+            "Modular Repairable Parts",
+            "Biodegradable Propellers"
+        ],
+        "specs": {
+            "battery": "20 MINS",
+            "weight": "310g",
+            "maxSpeed": "12 m/s",
+            "gimbal": "1-Axis Electronic",
+            "sensor": "1080p HD"
+        },
+        "isFeatured": false,
+        "stock": 25
+    },
+    {
+        "id": "hyperion-z",
+        "name": "Hyperion Z",
+        "series": "Pro Series",
+        "category": "Professional",
+        "price": 52000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/hyperion-z.png",
+        "description": "A high-altitude specialist designed for mountain expeditions and thin-air environments.",
+        "features": [
+            "High-Torque Oversized Rotors",
+            "Oxygen-Level Sensors",
+            "Heated Battery for Cold Tech",
+            "8KM Long-Range Link"
+        ],
+        "specs": {
+            "battery": "38 MINS",
+            "weight": "1.2kg",
+            "maxSpeed": "25 m/s",
+            "gimbal": "3-Axis Mechanical",
+            "sensor": "4/3 CMOS Hasselblad"
+        },
+        "isFeatured": true,
+        "stock": 4
+    },
+    {
+        "id": "vector-fpv-r",
+        "name": "Vector FPV-R",
+        "series": "Racing",
+        "category": "Sport",
+        "price": 24000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/vector-fpv.png",
+        "description": "Ready-to-fly (RTF) racing kit. Includes goggles and controller for the ultimate out-of-the-box experience.",
+        "features": [
+            "Analog Zero-Latency Feed",
+            "Plug-and-Play Maintenance",
+            "BetaFlight Pre-Tuned",
+            "LED Color-Sync Rotors"
+        ],
+        "specs": {
+            "battery": "10 MINS",
+            "weight": "550g",
+            "maxSpeed": "35 m/s",
+            "gimbal": "Fixed 25° Tilt",
+            "sensor": "CCD Racing Cam"
+        },
+        "isFeatured": false,
+        "stock": 12
+    },
+    {
+        "id": "atlas-sprayer-pro",
+        "name": "Atlas Sprayer Pro",
+        "series": "Enterprise",
+        "category": "Agricultural",
+        "price": 98000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/atlas-sprayer.png",
+        "description": "Precision spraying for large scale farms. Uses AI to detect pest-heavy zones.",
+        "features": [
+            "20L Smart Tank",
+            "Pest-Detection AI",
+            "Night-Spray Operations",
+            "Auto-Terrain Following"
+        ],
+        "specs": {
+            "battery": "22 MINS",
+            "weight": "8.5kg",
+            "maxSpeed": "9 m/s",
+            "gimbal": "None",
+            "sensor": "Multispectral"
+        },
+        "isFeatured": false,
+        "stock": 3
+    },
+    {
+        "id": "shadow-recon",
+        "name": "Shadow Recon",
+        "series": "Stealth Series",
+        "category": "Industrial",
+        "price": 61000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/shadow-recon.png",
+        "description": "Military-inspired surveillance drone with encrypted communication and silent flight.",
+        "features": [
+            "AES-256 Bit Encryption",
+            "Low-Noise Stealth Propellers",
+            "Thermal/IR Vision",
+            "Anti-Jamming GPS"
+        ],
+        "specs": {
+            "battery": "45 MINS",
+            "weight": "1.6kg",
+            "maxSpeed": "22 m/s",
+            "gimbal": "3-Axis Enclosed",
+            "sensor": "640x512 Thermal"
+        },
+        "isFeatured": true,
+        "stock": 2
+    },
+    {
+        "id": "glider-x1",
+        "name": "Glider X1",
+        "series": "Series Alpha",
+        "category": "Specialized",
+        "price": 13000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/glider-x1.png",
+        "description": "A hybrid between a plane and a drone. Efficient long-distance cruising.",
+        "features": [
+            "Vertical Takeoff (VTOL)",
+            "Efficient Wing Flight",
+            "10KM Control Range",
+            "Compact Folding Wings"
+        ],
+        "specs": {
+            "battery": "50 MINS",
+            "weight": "890g",
+            "maxSpeed": "30 m/s",
+            "gimbal": "2-Axis Front",
+            "sensor": "4K 30fps"
+        },
+        "isFeatured": false,
+        "stock": 10
+    },
+    {
+        "id": "pixel-air-nano",
+        "name": "Pixel Air Nano",
+        "series": "Nano Series",
+        "category": "Compact",
+        "price": 8200,
+        "currency": "BDT",
+        "image": "https://example.com/drones/pixel-air.png",
+        "description": "Designed for social media influencers. High-quality portrait mode (vertical) video.",
+        "features": [
+            "Native Vertical Shooting",
+            "TikTok/Reels Optimized",
+            "Auto-Beauty Filters",
+            "Palm Takeoff"
+        ],
+        "specs": {
+            "battery": "22 MINS",
+            "weight": "249g",
+            "maxSpeed": "10 m/s",
+            "gimbal": "3-Axis Vertical",
+            "sensor": "1/1.7\" CMOS"
+        },
+        "isFeatured": false,
+        "stock": 30
+    },
+    {
+        "id": "deep-dive-u1",
+        "name": "Deep Dive U1",
+        "series": "Stealth Series",
+        "category": "Specialized",
+        "price": 42000,
+        "currency": "BDT",
+        "image": "https://example.com/drones/deep-dive.png",
+        "description": "An underwater drone (ROV) for exploring lakes and oceans up to 100m deep.",
+        "features": [
+            "100M Depth Rating",
+            "4K Underwater Optics",
+            "Powerful LED Searchlights",
+            "Tethered Real-time Link"
+        ],
+        "specs": {
+            "battery": "4 HOURS",
+            "weight": "3.5kg",
+            "maxSpeed": "2 m/s",
+            "gimbal": "Fixed",
+            "sensor": "Sony IMX High-Sens"
+        },
+        "isFeatured": true,
+        "stock": 5
+    }
+]

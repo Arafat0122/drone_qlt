@@ -1,0 +1,383 @@
+[
+    {
+        "id": "batt-alpha-v1",
+        "name": "Alpha-Core G2 Battery",
+        "category": "Power",
+        "compatibility": [
+            "V168 Drone",
+            "Mini M2"
+        ],
+        "price": 4500,
+        "currency": "BDT",
+        "image": "https://example.com/assets/battery-g2.png",
+        "description": "High-density Lithium Polymer cell with smart discharge protection. Increases flight time by up to 15%.",
+        "specs": {
+            "capacity": "3500mAh",
+            "voltage": "11.4V",
+            "weight": "120g",
+            "chargeTime": "45 Mins"
+        },
+        "stock": 45
+    },
+    {
+        "id": "nd-filter-pro",
+        "name": "Cinema-Glass ND Kit",
+        "category": "Optics",
+        "compatibility": [
+            "SX-1 Cinematic",
+            "Vortex 8"
+        ],
+        "price": 3200,
+        "currency": "BDT",
+        "image": "https://example.com/assets/nd-filters.png",
+        "description": "Set of 4 filters (ND8, ND16, ND32, ND64) with multi-coated optical glass for professional motion blur.",
+        "specs": {
+            "material": "Schott Glass",
+            "coating": "Waterproof Nano",
+            "frame": "Aeronautical Aluminum",
+            "type": "Magnetic Mount"
+        },
+        "stock": 18
+    },
+    {
+        "id": "prop-guard-mini",
+        "name": "360° Stealth Guards",
+        "category": "Safety",
+        "compatibility": [
+            "Mini M2",
+            "Sky Scout"
+        ],
+        "price": 1200,
+        "currency": "BDT",
+        "image": "https://example.com/assets/guards.png",
+        "description": "Lightweight circular guards that protect propellers and surroundings during indoor flight.",
+        "specs": {
+            "radius": "120mm",
+            "weight": "30g (Set)",
+            "impactRes": "High",
+            "install": "Snap-on"
+        },
+        "stock": 60
+    },
+    {
+        "id": "case-hard-shell",
+        "name": "Titan-Case Waterproof",
+        "category": "Storage",
+        "compatibility": [
+            "Universal",
+            "Phantom X"
+        ],
+        "price": 5500,
+        "currency": "BDT",
+        "image": "https://example.com/assets/case.png",
+        "description": "IP67 rated hard shell case with custom-cut foam interior for drone, 3 batteries, and controller.",
+        "specs": {
+            "rating": "IP67 Waterproof",
+            "valves": "Pressure Equalizer",
+            "material": "Polypropylene",
+            "lock": "Dual Latches"
+        },
+        "stock": 10
+    },
+    {
+        "id": "hub-multi-charge",
+        "name": "Rapid-Charge Hub",
+        "category": "Power",
+        "compatibility": [
+            "Series Alpha",
+            "Pro Series"
+        ],
+        "price": 2800,
+        "currency": "BDT",
+        "image": "https://example.com/assets/hub.png",
+        "description": "Sequential charging hub that automatically detects the battery with the highest power and charges it first.",
+        "specs": {
+            "input": "PD 65W",
+            "slots": "3 Batteries",
+            "display": "LED Indicators",
+            "protection": "Over-charge Protection"
+        },
+        "stock": 22
+    },
+    {
+        "id": "remote-hood",
+        "name": "Sun-Shield Controller Hood",
+        "category": "Utility",
+        "compatibility": [
+            "All Standard Controllers"
+        ],
+        "price": 950,
+        "currency": "BDT",
+        "image": "https://example.com/assets/hood.png",
+        "description": "Foldable light shield to prevent screen glare during bright midday flight missions.",
+        "specs": {
+            "screenSize": "Up to 7.2 inch",
+            "weight": "45g",
+            "material": "PU Leather",
+            "folding": "Flat-fold"
+        },
+        "stock": 35
+    },
+    {
+        "id": "fpv-goggles-v2",
+        "name": "Neural-Link FPV Goggles",
+        "category": "Optics",
+        "compatibility": [
+            "Wasp FPV",
+            "Titan FPV"
+        ],
+        "price": 18500,
+        "currency": "BDT",
+        "image": "https://example.com/assets/goggles.png",
+        "description": "Dual 1080p OLED screens with 120Hz refresh rate for zero-latency immersive flight experience.",
+        "specs": {
+            "resolution": "1920x1080 per eye",
+            "latency": "28ms",
+            "FOV": "150 Degrees",
+            "batteryLife": "2 Hours"
+        },
+        "stock": 5
+    },
+    {
+        "id": "sd-card-128",
+        "name": "Ultra-Speed 128GB MicroSD",
+        "category": "Storage",
+        "compatibility": [
+            "All 4K Drones"
+        ],
+        "price": 1800,
+        "currency": "BDT",
+        "image": "https://example.com/assets/sd.png",
+        "description": "V30 speed class card optimized for 4K 60fps video recording without dropped frames.",
+        "specs": {
+            "class": "U3 / V30 / A2",
+            "readSpeed": "160MB/s",
+            "writeSpeed": "90MB/s",
+            "temp": "Extreme Resistant"
+        },
+        "stock": 100
+    },
+    {
+        "id": "prop-carbon-set",
+        "name": "Aero-Blade Carbon Props",
+        "category": "Performance",
+        "compatibility": [
+            "Vortex 8",
+            "Oracle V3"
+        ],
+        "price": 2400,
+        "currency": "BDT",
+        "image": "https://example.com/assets/props.png",
+        "description": "Rigid carbon fiber propellers that reduce vibration and increase motor efficiency.",
+        "specs": {
+            "material": "Full Carbon Fiber",
+            "design": "Quick Release",
+            "balance": "Dynamic Factory Calibrated",
+            "noise": "-4dB Reduction"
+        },
+        "stock": 28
+    },
+    {
+        "id": "landing-pad-pro",
+        "name": "Hangar-Pad Launch Surface",
+        "category": "Utility",
+        "compatibility": [
+            "Universal"
+        ],
+        "price": 1100,
+        "currency": "BDT",
+        "image": "https://example.com/assets/pad.png",
+        "description": "Double-sided waterproof landing pad to protect sensors from dust and grass during takeoff.",
+        "specs": {
+            "diameter": "75cm",
+            "weight": "250g",
+            "material": "Waterproof Nylon",
+            "includes": "Ground Nails"
+        },
+        "stock": 50
+    },
+    {
+        "id": "range-extender",
+        "name": "Signal-Boost Yagi Antenna",
+        "category": "Performance",
+        "compatibility": [
+            "Series Alpha",
+            "Pro Series"
+        ],
+        "price": 1500,
+        "currency": "BDT",
+        "image": "https://example.com/assets/antenna.png",
+        "description": "Directional antenna booster that increases signal stability in high-interference areas.",
+        "specs": {
+            "gain": "3dBi",
+            "frequency": "2.4GHz / 5.8GHz",
+            "material": "Silicone + Copper",
+            "weight": "22g"
+        },
+        "stock": 14
+    },
+    {
+        "id": "strobe-night",
+        "name": "Beacon-X Anti-Collision Strobe",
+        "category": "Safety",
+        "compatibility": [
+            "Universal"
+        ],
+        "price": 1350,
+        "currency": "BDT",
+        "image": "https://example.com/assets/strobe.png",
+        "description": "High-intensity LED strobe visible from 3 miles away. FAA compliant for night flight.",
+        "specs": {
+            "modes": "4 (Strobe, Flash, Fixed, SOS)",
+            "colors": "White, Red, Green",
+            "battery": "8 Hours",
+            "weight": "6g"
+        },
+        "stock": 40
+    },
+    {
+        "id": "motor-cleaner",
+        "name": "Precision Air-Duster Kit",
+        "category": "Utility",
+        "price": 850,
+        "currency": "BDT",
+        "image": "https://example.com/assets/cleaner.png",
+        "description": "Anti-static brushes and compressed air for maintaining brushless motors and gimbal joints.",
+        "specs": {
+            "brushes": "3 Sizes",
+            "solution": "Electronic Safe",
+            "cloth": "Microfiber Anti-Scratch",
+            "bag": "Travel Pouch Included"
+        },
+        "stock": 25
+    },
+    {
+        "id": "shoulder-bag-v3",
+        "name": "Rover-Pack Sling",
+        "category": "Storage",
+        "compatibility": [
+            "Compact Drones",
+            "Mini M2"
+        ],
+        "price": 3800,
+        "currency": "BDT",
+        "image": "https://example.com/assets/bag.png",
+        "description": "Tactical sling bag designed for quick access to your drone while hiking or traveling.",
+        "specs": {
+            "material": "Cordura 500D",
+            "pockets": "7 Specialized",
+            "strap": "Breathable Mesh",
+            "rainCover": "Included"
+        },
+        "stock": 12
+    },
+    {
+        "id": "car-charger-pd",
+        "name": "Nomad Car Charger",
+        "category": "Power",
+        "compatibility": [
+            "All USB-C Models"
+        ],
+        "price": 1900,
+        "currency": "BDT",
+        "image": "https://example.com/assets/car-charge.png",
+        "description": "Plug into your vehicle's accessory port to charge your drone batteries while driving between locations.",
+        "specs": {
+            "power": "PD 30W",
+            "port": "USB-C + USB-A",
+            "voltage": "12V-24V Input",
+            "protection": "Voltage Surge"
+        },
+        "stock": 20
+    },
+    {
+        "id": "li-po-safe-bag",
+        "name": "Fire-Guard LiPo Bag",
+        "category": "Safety",
+        "price": 750,
+        "currency": "BDT",
+        "image": "https://example.com/assets/lipobag.png",
+        "description": "Fire-resistant storage bag for batteries. Mandatory for most airline travels.",
+        "specs": {
+            "temp": "Up to 1000°F",
+            "size": "Small (2 Batteries)",
+            "material": "Fiberglass Fabric",
+            "closure": "Industrial Velcro"
+        },
+        "stock": 80
+    },
+    {
+        "id": "tablet-mount",
+        "name": "Atlas Tablet Bracket",
+        "category": "Utility",
+        "compatibility": [
+            "All Standard Controllers"
+        ],
+        "price": 1600,
+        "currency": "BDT",
+        "image": "https://example.com/assets/mount.png",
+        "description": "Securely mount iPad or Android tablets to your controller for a larger viewing screen.",
+        "specs": {
+            "width": "130mm to 190mm",
+            "material": "CNC Aluminum",
+            "angle": "360° Rotating",
+            "stability": "Dual-Spring Tension"
+        },
+        "stock": 15
+    },
+    {
+        "id": "smart-controller-case",
+        "name": "Silicone Guard Pro",
+        "category": "Safety",
+        "compatibility": [
+            "Smart Controller v2"
+        ],
+        "price": 600,
+        "currency": "BDT",
+        "image": "https://example.com/assets/silicone.png",
+        "description": "Non-slip silicone skin that protects your expensive remote from scratches and impact.",
+        "specs": {
+            "material": "High-Elastic Silicone",
+            "grip": "Texture Anti-Slip",
+            "access": "Precision Cutouts",
+            "heat": "Ventilation Design"
+        },
+        "stock": 55
+    },
+    {
+        "id": "leg-extensions",
+        "name": "Spider-Leg Risers",
+        "category": "Performance",
+        "compatibility": [
+            "V168 Drone",
+            "SX-1 Cinematic"
+        ],
+        "price": 800,
+        "currency": "BDT",
+        "image": "https://example.com/assets/legs.png",
+        "description": "Extends the landing gear by 35mm to keep the camera and gimbal away from dirt and sand.",
+        "specs": {
+            "heightIncrease": "35mm",
+            "weight": "18g",
+            "design": "Foldable",
+            "material": "ABS Impact Plastic"
+        },
+        "stock": 32
+    },
+    {
+        "id": "lanyard-neck-strap",
+        "name": "Commander Pro Lanyard",
+        "category": "Utility",
+        "price": 550,
+        "currency": "BDT",
+        "image": "https://example.com/assets/lanyard.png",
+        "description": "Adjustable neck strap to take the weight off your hands during long flight sessions.",
+        "specs": {
+            "material": "Nylon + Leather",
+            "length": "Adjustable 40-70cm",
+            "hook": "Stainless Steel",
+            "pad": "Padded Shoulder Area"
+        },
+        "stock": 90
+    }
+]
