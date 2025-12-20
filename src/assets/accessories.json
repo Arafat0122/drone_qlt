@@ -9,7 +9,7 @@
         ],
         "price": 4500,
         "currency": "BDT",
-        "image": "https://example.com/assets/battery-g2.png",
+        "image": "https://png.pngtree.com/png-vector/20231017/ourmid/pngtree-battery-for-gimbal-video-stabilizer-stabilizer-png-image_10277291.png",
         "description": "High-density Lithium Polymer cell with smart discharge protection. Increases flight time by up to 15%.",
         "specs": {
             "capacity": "3500mAh",
@@ -29,7 +29,7 @@
         ],
         "price": 3200,
         "currency": "BDT",
-        "image": "https://example.com/assets/nd-filters.png",
+        "image": "https://i.ibb.co.com/0p4YWR84/Cinema-Glass-ND-Kit.png",
         "description": "Set of 4 filters (ND8, ND16, ND32, ND64) with multi-coated optical glass for professional motion blur.",
         "specs": {
             "material": "Schott Glass",
@@ -49,7 +49,7 @@
         ],
         "price": 1200,
         "currency": "BDT",
-        "image": "https://example.com/assets/guards.png",
+        "image": "https://i.ibb.co.com/V0k8rdw2/360-Stealth-Guards.png",
         "description": "Lightweight circular guards that protect propellers and surroundings during indoor flight.",
         "specs": {
             "radius": "120mm",
@@ -69,7 +69,7 @@
         ],
         "price": 5500,
         "currency": "BDT",
-        "image": "https://example.com/assets/case.png",
+        "image": "https://i.ibb.co.com/vx1Vr88r/Titan-Case-Waterproof.png",
         "description": "IP67 rated hard shell case with custom-cut foam interior for drone, 3 batteries, and controller.",
         "specs": {
             "rating": "IP67 Waterproof",
@@ -89,7 +89,7 @@
         ],
         "price": 2800,
         "currency": "BDT",
-        "image": "https://example.com/assets/hub.png",
+        "image": "https://i.ibb.co.com/9mkXpBf2/Rapid-Charge-Hub.png",
         "description": "Sequential charging hub that automatically detects the battery with the highest power and charges it first.",
         "specs": {
             "input": "PD 65W",
@@ -108,7 +108,7 @@
         ],
         "price": 950,
         "currency": "BDT",
-        "image": "https://example.com/assets/hood.png",
+        "image": "https://i.ibb.co.com/d0f94BqS/Sun-Shield-Controller-Hood.png",
         "description": "Foldable light shield to prevent screen glare during bright midday flight missions.",
         "specs": {
             "screenSize": "Up to 7.2 inch",
@@ -128,7 +128,7 @@
         ],
         "price": 18500,
         "currency": "BDT",
-        "image": "https://example.com/assets/goggles.png",
+        "image": "https://assets.newatlas.com/dims4/default/79b7b21/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2Farchive%2Fdji-fat-shark-hd-fpv-goggles-2.png&na.image_optimisation=0",
         "description": "Dual 1080p OLED screens with 120Hz refresh rate for zero-latency immersive flight experience.",
         "specs": {
             "resolution": "1920x1080 per eye",
@@ -147,7 +147,7 @@
         ],
         "price": 1800,
         "currency": "BDT",
-        "image": "https://example.com/assets/sd.png",
+        "image": "https://www.startech.com.bd/image/cache/catalog/memory-card/sandisk/sandisk-ultra-128gb-100mbps-500x500.webp",
         "description": "V30 speed class card optimized for 4K 60fps video recording without dropped frames.",
         "specs": {
             "class": "U3 / V30 / A2",
@@ -167,7 +167,7 @@
         ],
         "price": 2400,
         "currency": "BDT",
-        "image": "https://example.com/assets/props.png",
+        "image": "https://www.sensenich.com/wp-content/uploads/2019/04/3E0M6-68UE-WwR3-scaled.png",
         "description": "Rigid carbon fiber propellers that reduce vibration and increase motor efficiency.",
         "specs": {
             "material": "Full Carbon Fiber",
@@ -186,7 +186,7 @@
         ],
         "price": 1100,
         "currency": "BDT",
-        "image": "https://example.com/assets/pad.png",
+        "image": "https://i.ibb.co.com/YTWpTvbf/Hangar-Pad-Launch-Surface.png",
         "description": "Double-sided waterproof landing pad to protect sensors from dust and grass during takeoff.",
         "specs": {
             "diameter": "75cm",
@@ -206,7 +206,7 @@
         ],
         "price": 1500,
         "currency": "BDT",
-        "image": "https://example.com/assets/antenna.png",
+        "image": "https://alienth.cn/cdn/shop/products/ALIENTECH-PRO-5.8G-antenna-signal-booster-range-extender-for-DJI-mavic-mini-3-PRO-DJI-RC-CONTROLLER_800x.png?v=1662707436",
         "description": "Directional antenna booster that increases signal stability in high-interference areas.",
         "specs": {
             "gain": "3dBi",
@@ -225,7 +225,7 @@
         ],
         "price": 1350,
         "currency": "BDT",
-        "image": "https://example.com/assets/strobe.png",
+        "image": "https://i.ibb.co.com/b5Wmhm2J/Beacon-X-Anti-Collision-Strobe.png",
         "description": "High-intensity LED strobe visible from 3 miles away. FAA compliant for night flight.",
         "specs": {
             "modes": "4 (Strobe, Flash, Fixed, SOS)",
@@ -241,7 +241,7 @@
         "category": "Utility",
         "price": 850,
         "currency": "BDT",
-        "image": "https://example.com/assets/cleaner.png",
+        "image": "https://i.ibb.co.com/WvMLBTcj/Precision-Air-Duster-Kit.png",
         "description": "Anti-static brushes and compressed air for maintaining brushless motors and gimbal joints.",
         "specs": {
             "brushes": "3 Sizes",
@@ -261,7 +261,7 @@
         ],
         "price": 3800,
         "currency": "BDT",
-        "image": "https://example.com/assets/bag.png",
+        "image": "https://i.ibb.co.com/QvFvCtLp/Rover-Pack-Sling.png",
         "description": "Tactical sling bag designed for quick access to your drone while hiking or traveling.",
         "specs": {
             "material": "Cordura 500D",
@@ -280,7 +280,7 @@
         ],
         "price": 1900,
         "currency": "BDT",
-        "image": "https://example.com/assets/car-charge.png",
+        "image": "https://i.ibb.co.com/C32ccrN7/Nomad-Car-Charger.png",
         "description": "Plug into your vehicle's accessory port to charge your drone batteries while driving between locations.",
         "specs": {
             "power": "PD 30W",
@@ -296,7 +296,7 @@
         "category": "Safety",
         "price": 750,
         "currency": "BDT",
-        "image": "https://example.com/assets/lipobag.png",
+        "image": "https://iflight-rc.eu/cdn/shop/files/battery-bag-lipo-guard-986658.png?v=1731444638&width=1100",
         "description": "Fire-resistant storage bag for batteries. Mandatory for most airline travels.",
         "specs": {
             "temp": "Up to 1000°F",
@@ -315,7 +315,7 @@
         ],
         "price": 1600,
         "currency": "BDT",
-        "image": "https://example.com/assets/mount.png",
+        "image": "https://bssholland.com/wp-content/uploads/2021/09/60b6681cde21e0600dd0086c_gcs_2.7_opt.png",
         "description": "Securely mount iPad or Android tablets to your controller for a larger viewing screen.",
         "specs": {
             "width": "130mm to 190mm",
@@ -334,7 +334,7 @@
         ],
         "price": 600,
         "currency": "BDT",
-        "image": "https://example.com/assets/silicone.png",
+        "image": "https://i.ibb.co.com/j952CRdc/Silicone-Guard-Pro.png",
         "description": "Non-slip silicone skin that protects your expensive remote from scratches and impact.",
         "specs": {
             "material": "High-Elastic Silicone",
@@ -354,7 +354,7 @@
         ],
         "price": 800,
         "currency": "BDT",
-        "image": "https://example.com/assets/legs.png",
+        "image": "https://i.ibb.co.com/chNpFQX6/Spider-Leg-Risers.png",
         "description": "Extends the landing gear by 35mm to keep the camera and gimbal away from dirt and sand.",
         "specs": {
             "heightIncrease": "35mm",
@@ -370,7 +370,7 @@
         "category": "Utility",
         "price": 550,
         "currency": "BDT",
-        "image": "https://example.com/assets/lanyard.png",
+        "image": "https://i.ibb.co.com/zWFPDFxV/Commander-Pro-Lanyard.png",
         "description": "Adjustable neck strap to take the weight off your hands during long flight sessions.",
         "specs": {
             "material": "Nylon + Leather",
