@@ -1,13 +1,19 @@
-import React from 'react';
+import { Facebook, Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
+    const socialData = [
+        { icon: Youtube, label: 'Youtube', link: 'https://www.youtube.com/@CodesRaft' },
+        { icon: Facebook, label: 'Facebook', link: 'https://web.facebook.com/codesraft' },
+        { icon: Instagram, label: 'Instagram', link: '#' },
+        { icon: Linkedin, label: 'Linkedin', link: 'https://www.linkedin.com/company/codesraft' }
+    ];
 
     return (
         <footer className="relative mt-20 pt-20 pb-10 px-6 border-t border-white/5 overflow-hidden bg-[#050505]">
             {/* Mega Background Text - Responsive sizing using viewport units */}
-            <div className="absolute -bottom-10 md:-bottom-20 left-1/2 -translate-x-1/2 text-[18vw] font-black text-white/[0.02] tracking-tighter select-none z-0 uppercase italic whitespace-nowrap">
+            <div className="absolute -bottom-10 md:-bottom-20 left-1/2 -translate-x-1/2 text-[18vw] font-black text-white/[0.03] tracking-tighter select-none z-0 uppercase italic whitespace-nowrap">
                 DroneQlt
             </div>
 
@@ -63,7 +69,7 @@ const Footer = () => {
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
-                            <span className="group-hover:text-zinc-300 transition-colors">Dubai, UAE</span>
+                            <span className="group-hover:text-zinc-300 transition-colors">Dhaka, Bangladesh</span>
                         </li>
                         <li className="flex items-center gap-3 group">
                             <svg className="w-4 h-4 text-blue-500 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -91,19 +97,26 @@ const Footer = () => {
                     </div>
 
                     <div className="flex gap-4">
-                        {[
-                            { icon: 'M24 4.557c-.883.392...', label: 'Twitter' },
-                            { icon: 'M12 2.163c3.204 0...', label: 'Instagram' }
-                        ].map((social, idx) => (
-                            <div
-                                key={idx}
-                                className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-blue-600 hover:border-blue-600 text-white cursor-pointer transition-all duration-500 group"
-                            >
-                                <svg className="w-4 h-4 fill-current transition-transform group-hover:scale-110" viewBox="0 0 24 24">
-                                    <path d={social.icon} />
-                                </svg>
-                            </div>
-                        ))}
+                        {socialData.map((social, idx) => {
+                            const IconComponent = social.icon; // Define as a component
+                            return (
+                                <a
+                                    key={idx}
+                                    target='_blank'
+                                    href={social.link}
+                                    aria-label={social.label}
+                                    className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center 
+                                   hover:bg-blue-600 hover:border-blue-600 text-zinc-400 hover:text-white 
+                                   cursor-pointer transition-all duration-500 group"
+                                >
+                                    <IconComponent
+                                        size={18}
+                                        strokeWidth={2}
+                                        className="transition-transform group-hover:scale-110"
+                                    />
+                                </a>
+                            );
+                        })}
                     </div>
                 </div>
             </div>

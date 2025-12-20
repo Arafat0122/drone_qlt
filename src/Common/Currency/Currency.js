@@ -5,7 +5,7 @@ export const getCurrencyData = async () => {
     try {
         // 1. Detect Currency Code (e.g., "USD", "AED")
         const locale = Intl.NumberFormat().resolvedOptions().locale;
-        const currencyCode = new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD' })
+        const currencyCode = new Intl.NumberFormat(locale, { style: 'currency', currency: 'BDT' })
             .resolvedOptions().currency || 'BDT';
 
         // 2. Fetch Live Rates from BDT

@@ -9,12 +9,14 @@ import Support from "../Pages/Support/Support";
 import Repair from "../Pages/Repair/Repair";
 import PrivacyProtocol from "../Pages/LegalDocument/PrivacyProtocol";
 import TermsOfFlight from "../Pages/LegalDocument/TermsOfFlight";
+import ScrollToTop from "./ScrollToTop";
 
 
 export const router = createBrowserRouter([
     {
         path: "/",
         element: <>
+            <ScrollToTop />
             <Layout />
         </>,
         children: [
